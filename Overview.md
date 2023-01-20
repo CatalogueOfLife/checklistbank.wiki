@@ -1,4 +1,3 @@
-# ChecklistBank documentation
 
  * what is it? who runs it? 
  * what can I do with CLB?
